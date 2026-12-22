@@ -1,8 +1,19 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"bs-insertlink-internal-file-link-button-label": "فائل چݨو"
+	"bs-insertlink-desc": "لنک لکھݨ کیتے ڈائیلاگ خانہ",
+	"bs-insertlink-tab-file": "فائل دا لنک",
+	"bs-insertlink-internal-file-link-button-label": "فائل چݨو",
+	"bs-insertlink-external-file-switch-label": "نیٹ ورک ونڈ رستہ (URI)",
+	"bs-insertlink-pref-filesystemmap": "ٻاہرلیاں فائلاں کیتے اجازت آلیاں جاہیں",
+	"bs-insertlink-pref-filesystemmap-fs-prefix": "فائل نظام اڳیتر",
+	"bs-insertlink-pref-filesystemmap-web-prefix": "ویب توں پڄ سڳݨ آلا اڳیتر",
+	"bs-insertlink-pref-allowunmapped": "نقشے بناں لنکاں دی اجازت ݙیو",
+	"bs-insertlink-pref-filesystemmap-help": "ٻاہرلیاں فائل جاہیں جنہاں نال لنک کرݨ دی اجازت ہے۔ ایہ جاہیں کنجی/قدر جوڑیاں وچ لکھیاں ویندیاں ہِن",
+	"bs-insertlink-pref-filesystemmap-fs-prefix-help": "ذخیرے دا رستہ۔ لائیاں ڈرائیواں کیتے، مثال: X:\\Documents",
+	"bs-insertlink-pref-filesystemmap-web-prefix-help": "انڈیکس تھئی جسمانی جاہ توں انڈیکس تھئیاں ساریاں فائلاں ڳول نتیجیاں وچ اڳیتر نال آندیاں ہِن۔ ایہ اوݙوں ورتݨا چاہیدے جݙاں فائلاں ویب سرور توں مل سڳن۔ طے شدہ طور تے URL اڳیتر جسمانی رستے جیہی قدر تے لایا ویندے۔"
 }
